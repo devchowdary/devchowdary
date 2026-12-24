@@ -145,6 +145,26 @@
 
 ---
 
+---
+
+## 🕰️ Forgotten Gems (Least Recently Pushed)
+
+<!-- LEAST_RECENT_REPOS:START -->
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <strong>Loading...</strong>
+    </td>
+    <td align="center" width="33%">
+      <strong>Loading...</strong>
+    </td>
+    <td align="center" width="33%">
+      <strong>Loading...</strong>
+    </td>
+  </tr>
+</table>
+<!-- LEAST_RECENT_REPOS:END -->
+
 <h3 align="center">⚡ Turning Data into Intelligence, One Pipeline at a Time!</h3>
 
 <p align="center">
